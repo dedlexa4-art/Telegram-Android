@@ -10945,6 +10945,16 @@
     <string name="SettingsDevices">Devices</string>
     <string name="SettingsDevicesInfo">Manage connected devices</string>
     <string name="SettingsPowerSaving">Power Saving</string>
+    <string name="GhostSettings">Ghost Mode</string>
+    <string name="GhostSettingsInfo">Read receipts, typing, online status</string>
+    <string name="GhostSettingsHeader">Do not send</string>
+    <string name="GhostHideRead">Read receipts</string>
+    <string name="GhostHideReadInfo">Chats you open stay unread for the other side. Sending a message or choosing “Mark as read” in the chat list still marks the chat as read.</string>
+    <string name="GhostHideReadContents">Listened and watched marks</string>
+    <string name="GhostHideReadContentsInfo">Voice and video messages you play are not reported as played. Self-destructing media is not affected.</string>
+    <string name="GhostHideTyping">Typing status</string>
+    <string name="GhostHideOnline">Online status</string>
+    <string name="GhostHideOnlineInfo">The app reports you as offline. The server may still show you online briefly when you send a message.</string>
     <string name="SettingsPowerSavingInfo">Reduce power usage on low charge</string>
     <string name="SettingsLanguage">Language</string>
     <string name="AddAccountInfo1_one">You can add %d additional account.</string>
